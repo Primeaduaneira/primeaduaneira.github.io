@@ -646,3 +646,27 @@ body.error404 .full-height {
 		padding: 0;
 	}
 }
+/* Quem Somos: coluna da esquerda distribuída na altura da coluna da direita (10-12-2026) */
+@media only screen and (min-width:961px) {
+	#quem-somos .flex-row {
+		align-items: stretch;
+	}
+
+	#quem-somos .col-5 {
+		display: flex;
+	}
+
+	#quem-somos .texto {
+		display: flex;
+		flex-direction: column;
+	}
+
+	#quem-somos .texto h3,
+	#quem-somos .texto h3 ~ p {
+		margin-top: auto;
+	}
+
+	#quem-somos .texto h3 + p {
+		margin-top: 0;
+	}
+}
